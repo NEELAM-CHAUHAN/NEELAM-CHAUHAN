@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="art/header-dark.svg">
+  <img alt="Neelam" src="art/header-light.svg">
+</picture>
+
 # 💫 About Me:
 I'm a third-year Computer Science Engineering student at VIT Bhopal University, driven by an interest in software engineering, problem-solving, and emerging technologies.
 
